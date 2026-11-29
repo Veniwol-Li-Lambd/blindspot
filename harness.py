@@ -48,6 +48,8 @@ try:
         from openinference.instrumentation.openai import OpenAIInstrumentor
     elif stack == "tl":
         from opentelemetry.instrumentation.openai import OpenAIInstrumentor
+    elif stack == "gn":
+        from opentelemetry.instrumentation.genai.openai import OpenAIInstrumentor
     else:
         raise SystemExit("bad stack")
     OpenAIInstrumentor().instrument()

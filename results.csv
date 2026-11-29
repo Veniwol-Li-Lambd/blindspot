@@ -179,3 +179,93 @@ opentelemetry-instrumentation-openai,0.63.1,resp_stream_parallel3,capture_limit4
 opentelemetry-instrumentation-openai,0.63.1,resp_parallel3_2k,capture_limit4096,3,1,complete/missing/truncated,spans=1:openai.response logs=0 names_seen=2/3 max_arg_string=4096/2231 where=span[openai.response].attr
 opentelemetry-instrumentation-openai,0.63.1,resp_long20k,capture_limit4096,1,0,truncated,spans=1:openai.response logs=0 max_arg_string=4096/20206 where=span[openai.response].attr
 opentelemetry-instrumentation-openai,0.63.1,resp_stream_long20k,capture_limit4096,1,0,truncated,spans=1:openai.response logs=0 max_arg_string=4096/20241 where=span[openai.response].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_one,default,1,0,missing,spans=1:chat chat_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3,default,3,0,missing,spans=1:chat chat_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_one,default,1,0,missing,spans=1:chat chat_stream_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3,default,3,0,missing,spans=1:chat chat_stream_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3_2k,default,3,0,missing,spans=1:chat chat_parallel3_2k logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3_2k,default,3,0,missing,spans=1:chat chat_stream_parallel3_2k logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_long20k,default,1,0,missing,spans=1:chat chat_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_long20k,default,1,0,missing,spans=1:chat chat_stream_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_one,default,1,0,missing,spans=1:chat resp_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_one,default,1,0,missing,spans=1:chat resp_stream_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3,default,3,0,missing,spans=1:chat resp_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_parallel3,default,3,0,missing,spans=1:chat resp_stream_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3_2k,default,3,0,missing,spans=1:chat resp_parallel3_2k logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_long20k,default,1,0,missing,spans=1:chat resp_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_long20k,default,1,0,missing,spans=1:chat resp_stream_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_one,capture,1,0,missing,spans=1:chat chat_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3,capture,3,0,missing,spans=1:chat chat_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_one,capture,1,0,missing,spans=1:chat chat_stream_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3,capture,3,0,missing,spans=1:chat chat_stream_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3_2k,capture,3,0,missing,spans=1:chat chat_parallel3_2k logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3_2k,capture,3,0,missing,spans=1:chat chat_stream_parallel3_2k logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_long20k,capture,1,0,missing,spans=1:chat chat_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_long20k,capture,1,0,missing,spans=1:chat chat_stream_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_one,capture,1,0,missing,spans=1:chat resp_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_one,capture,1,0,missing,spans=1:chat resp_stream_one logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3,capture,3,0,missing,spans=1:chat resp_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_parallel3,capture,3,0,missing,spans=1:chat resp_stream_parallel3 logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3_2k,capture,3,0,missing,spans=1:chat resp_parallel3_2k logs=0 names_seen=0/3
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_long20k,capture,1,0,missing,spans=1:chat resp_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_long20k,capture,1,0,missing,spans=1:chat resp_stream_long20k logs=0 names_seen=0/1
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_one,capture_span_only,1,1,complete,spans=1:chat chat_one logs=0 where=span[chat chat_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3,capture_span_only,3,3,complete,spans=1:chat chat_parallel3 logs=0 where=span[chat chat_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_one,capture_span_only,1,1,complete,spans=1:chat chat_stream_one logs=0 where=span[chat chat_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3,capture_span_only,3,3,complete,spans=1:chat chat_stream_parallel3 logs=0 where=span[chat chat_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3_2k,capture_span_only,3,3,complete,spans=1:chat chat_parallel3_2k logs=0 where=span[chat chat_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3_2k,capture_span_only,3,3,complete,spans=1:chat chat_stream_parallel3_2k logs=0 where=span[chat chat_stream_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_long20k,capture_span_only,1,1,complete,spans=1:chat chat_long20k logs=0 where=span[chat chat_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_long20k,capture_span_only,1,1,complete,spans=1:chat chat_stream_long20k logs=0 where=span[chat chat_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_one,capture_span_only,1,1,complete,spans=1:chat resp_one logs=0 where=span[chat resp_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_one,capture_span_only,1,1,complete,spans=1:chat resp_stream_one logs=0 where=span[chat resp_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3,capture_span_only,3,3,complete,spans=1:chat resp_parallel3 logs=0 where=span[chat resp_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_parallel3,capture_span_only,3,3,complete,spans=1:chat resp_stream_parallel3 logs=0 where=span[chat resp_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3_2k,capture_span_only,3,3,complete,spans=1:chat resp_parallel3_2k logs=0 where=span[chat resp_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_long20k,capture_span_only,1,1,complete,spans=1:chat resp_long20k logs=0 where=span[chat resp_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_long20k,capture_span_only,1,1,complete,spans=1:chat resp_stream_long20k logs=0 where=span[chat resp_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_one,capture_span_and_event,1,1,complete,spans=1:chat chat_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3,capture_span_and_event,3,3,complete,spans=1:chat chat_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_one,capture_span_and_event,1,1,complete,spans=1:chat chat_stream_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3,capture_span_and_event,3,3,complete,spans=1:chat chat_stream_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3_2k,capture_span_and_event,3,3,complete,spans=1:chat chat_parallel3_2k logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3_2k,capture_span_and_event,3,3,complete,spans=1:chat chat_stream_parallel3_2k logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_long20k,capture_span_and_event,1,1,complete,spans=1:chat chat_long20k logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_long20k,capture_span_and_event,1,1,complete,spans=1:chat chat_stream_long20k logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_one,capture_span_and_event,1,1,complete,spans=1:chat resp_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_one,capture_span_and_event,1,1,complete,spans=1:chat resp_stream_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3,capture_span_and_event,3,3,complete,spans=1:chat resp_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_parallel3,capture_span_and_event,3,3,complete,spans=1:chat resp_stream_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3_2k,capture_span_and_event,3,3,complete,spans=1:chat resp_parallel3_2k logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_long20k,capture_span_and_event,1,1,complete,spans=1:chat resp_long20k logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_long20k,capture_span_and_event,1,1,complete,spans=1:chat resp_stream_long20k logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_one,capture_span_only_limit4096,1,1,complete,spans=1:chat chat_one logs=0 where=span[chat chat_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3,capture_span_only_limit4096,3,3,complete,spans=1:chat chat_parallel3 logs=0 where=span[chat chat_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_one,capture_span_only_limit4096,1,1,complete,spans=1:chat chat_stream_one logs=0 where=span[chat chat_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3,capture_span_only_limit4096,3,3,complete,spans=1:chat chat_stream_parallel3 logs=0 where=span[chat chat_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3_2k,capture_span_only_limit4096,3,1,complete/missing/truncated,spans=1:chat chat_parallel3_2k logs=0 names_seen=1/3 max_arg_string=4096/2231 where=span[chat chat_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3_2k,capture_span_only_limit4096,3,1,complete/missing/truncated,spans=1:chat chat_stream_parallel3_2k logs=0 names_seen=1/3 max_arg_string=4096/2266 where=span[chat chat_stream_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_long20k,capture_span_only_limit4096,1,0,truncated,spans=1:chat chat_long20k logs=0 names_seen=0/1 max_arg_string=4096/20206 where=span[chat chat_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_long20k,capture_span_only_limit4096,1,0,truncated,spans=1:chat chat_stream_long20k logs=0 names_seen=0/1 max_arg_string=4096/20241 where=span[chat chat_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_one,capture_span_only_limit4096,1,1,complete,spans=1:chat resp_one logs=0 where=span[chat resp_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_one,capture_span_only_limit4096,1,1,complete,spans=1:chat resp_stream_one logs=0 where=span[chat resp_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3,capture_span_only_limit4096,3,3,complete,spans=1:chat resp_parallel3 logs=0 where=span[chat resp_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_parallel3,capture_span_only_limit4096,3,3,complete,spans=1:chat resp_stream_parallel3 logs=0 where=span[chat resp_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3_2k,capture_span_only_limit4096,3,1,complete/missing/truncated,spans=1:chat resp_parallel3_2k logs=0 names_seen=1/3 max_arg_string=4096/2231 where=span[chat resp_parallel3_2k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_long20k,capture_span_only_limit4096,1,0,truncated,spans=1:chat resp_long20k logs=0 names_seen=0/1 max_arg_string=4096/20206 where=span[chat resp_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_long20k,capture_span_only_limit4096,1,0,truncated,spans=1:chat resp_stream_long20k logs=0 names_seen=0/1 max_arg_string=4096/20241 where=span[chat resp_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_one,capture_span_and_event_limit4096,1,1,complete,spans=1:chat chat_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3,capture_span_and_event_limit4096,3,3,complete,spans=1:chat chat_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_one,capture_span_and_event_limit4096,1,1,complete,spans=1:chat chat_stream_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3,capture_span_and_event_limit4096,3,3,complete,spans=1:chat chat_stream_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_parallel3_2k,capture_span_and_event_limit4096,3,3,complete,spans=1:chat chat_parallel3_2k logs=1 spans_only_seen=1/3(complete/missing/truncated) where=log[gen_ai.client.inference.operation.details].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_parallel3_2k,capture_span_and_event_limit4096,3,3,complete,spans=1:chat chat_stream_parallel3_2k logs=1 spans_only_seen=1/3(complete/missing/truncated) where=log[gen_ai.client.inference.operation.details].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_long20k,capture_span_and_event_limit4096,1,0,truncated,spans=1:chat chat_long20k logs=1 spans_only_seen=0/1(truncated) max_arg_string=4096/20206 where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,chat_stream_long20k,capture_span_and_event_limit4096,1,0,truncated,spans=1:chat chat_stream_long20k logs=1 spans_only_seen=0/1(truncated) max_arg_string=4096/20241 where=log[gen_ai.client.inference.operation.details].attr;span[chat chat_stream_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_one,capture_span_and_event_limit4096,1,1,complete,spans=1:chat resp_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_one,capture_span_and_event_limit4096,1,1,complete,spans=1:chat resp_stream_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_stream_one].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3,capture_span_and_event_limit4096,3,3,complete,spans=1:chat resp_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_parallel3,capture_span_and_event_limit4096,3,3,complete,spans=1:chat resp_stream_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_stream_parallel3].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_parallel3_2k,capture_span_and_event_limit4096,3,3,complete,spans=1:chat resp_parallel3_2k logs=1 spans_only_seen=1/3(complete/missing/truncated) where=log[gen_ai.client.inference.operation.details].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_long20k,capture_span_and_event_limit4096,1,0,truncated,spans=1:chat resp_long20k logs=1 spans_only_seen=0/1(truncated) max_arg_string=4096/20206 where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_long20k].attr
+opentelemetry-instrumentation-genai-openai,1.3b0,resp_stream_long20k,capture_span_and_event_limit4096,1,0,truncated,spans=1:chat resp_stream_long20k logs=1 spans_only_seen=0/1(truncated) max_arg_string=4096/20241 where=log[gen_ai.client.inference.operation.details].attr;span[chat resp_stream_long20k].attr

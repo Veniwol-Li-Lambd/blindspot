@@ -13,6 +13,7 @@ The official `openai` client calls it, and spans and log records are exported in
 | openai-v2, pinned so it imports | same | util-genai **1.1b0** + httpx 0.29.0 |
 | OpenInference | openinference-instrumentation-openai 0.1.77 | openinference-instrumentation 0.1.83 |
 | Traceloop / OpenLLMetry | opentelemetry-instrumentation-openai 0.63.1 | semantic-conventions-ai 0.5.1 |
+| openai-v2 successor | opentelemetry-instrumentation-genai-openai 1.3b0 (latest on PyPI) | pip picks util-genai 1.3b0; no httpx needed |
 | all | openai 3.60.0 (depends on httpx2, not httpx), opentelemetry-sdk/api 1.45.2, instrumentation 0.66b2 | |
 
 Full freeze: `versions_freeze.txt`.
@@ -27,7 +28,7 @@ It searches every span attribute, span event and log record, including JSON nest
 
 Settings: the stack's defaults; content capture on (openai-v2: `OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=true`, plus a run with `OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_latest_experimental` and `=SPAN_AND_EVENT`; OpenInference: `OPENINFERENCE_HIDE_*=false`; Traceloop: `TRACELOOP_TRACE_CONTENT=true`); and capture on with `OTEL_ATTRIBUTE_VALUE_LENGTH_LIMIT=4096`.
 
-## Results (`results.csv`, 180 rows)
+## Results (`results.csv`, 270 rows; the successor package's 90 rows are described in [Successor package](#successor-package))
 
 | stack | setting | calls seen complete / returned | routes with no span | routes not complete |
 |---|---|---|---|---|
@@ -42,6 +43,37 @@ Settings: the stack's defaults; content capture on (openai-v2: `OTEL_INSTRUMENTA
 | Traceloop | capture_limit4096 | 19/29 | 0/15 | long20k ×4 + parallel3_2k ×3 |
 
 Streaming and parallel calls came through intact in every stack that produced a span. No stack lost a call because of streaming.
+
+## Successor package
+
+openai-v2 is deprecated in opentelemetry-python-contrib (security fixes only). Development moved to
+[opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai), and the package that replaces it is
+`opentelemetry-instrumentation-genai-openai`. It was measured on 2026-11-30 with the same mock, the same 15 routes and the same checker,
+in a fresh venv: `pip install openai opentelemetry-sdk opentelemetry-instrumentation-genai-openai`, which resolved
+genai-openai 1.3b0, util-genai 1.3b0, openai 3.60.0 and httpx2 2.16.2 (no httpx). Harness stack name: `gn`.
+
+The package docstring documents `OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT` = `span_only`, `event_only` or `span_and_event`,
+and says it always uses the latest GenAI semantic conventions (no opt-in variable).
+
+| setting | calls seen complete / returned | routes with no span | routes not complete |
+|---|---|---|---|
+| default | 0/29 | 0/15 | all 15 (no content, as documented) |
+| capture (`true`) | 0/29 | 0/15 | all 15 |
+| capture_span_only | 29/29 | 0/15 | none |
+| capture_span_and_event | 29/29 | 0/15 | none |
+| capture_span_only_limit4096 | 19/29 | 0/15 | long20k ×4 + parallel3_2k ×3 |
+| capture_span_and_event_limit4096 | 25/29 (span only: 19/29) | 0/15 | the 4 long20k routes |
+
+Against the four gaps:
+
+- Gap 1 (does not load, silently): **fixed.** It imports with a plain install and emits one span per call on every route by default.
+- Gap 2 (Responses API not recorded): **fixed.** All 7 Responses routes, streaming included, produce a span (named `chat <model>`, operation `chat`), and with capture on every function call is complete.
+- Gap 3 (`true`): **the same fallback, now documented.** `true` prints one line, `true is not a valid option ... Defaulting to NO_CONTENT`, and records no tool names or arguments. `true` is no longer the documented value, so this is a migration trap for openai-v2 users rather than a bug in the package.
+- Gap 4 (one length limit drops later parallel calls): **remains, on spans.** All tool calls are still in the single `gen_ai.output.messages` attribute. With a 4096 limit and 3 parallel calls of ~2.2 KB, the span keeps call 0, the arguments of call 1 without its name, and nothing of call 2, on Chat Completions, streaming Chat Completions and Responses alike. There is no truncation marker. With `span_and_event`, the log record `gen_ai.client.inference.operation.details` keeps all 3 calls (its `gen_ai.output.messages` is 7,095 characters, not cut).
+
+Reproduce: `bash setup.sh`, then `python3 run_all.py gn` (reruns only this stack and keeps the other rows), then
+`python3 inspect_dump.py chat_parallel3_2k out/dumps/gn__capture_span_only_limit4096__chat_parallel3_2k.json`.
+Only the `gn` dumps for the two limit settings are committed.
 
 ## Expected behaviour (documented, not counted as gaps)
 

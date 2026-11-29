@@ -19,5 +19,10 @@
   "openai": "3.60.0",
   "opentelemetry-sdk": "1.45.2",
   "opentelemetry-instrumentation-openai": "0.63.1"
+ },
+ "gn": {
+  "openai": "3.60.0",
+  "opentelemetry-sdk": "1.45.2",
+  "opentelemetry-instrumentation-genai-openai": "1.3b0"
  }
 }

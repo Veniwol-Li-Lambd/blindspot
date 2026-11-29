@@ -1,6 +1,6 @@
 """Start the mock, run every stack x setting in its own process, write
 out/results.jsonl and results.csv. Run with the system python3 inside WSL,
-from the repo root after setup.sh (venv_v2, venv_v2_repro, venv_oi, venv_tl next to this file)."""
+from the repo root after setup.sh (venv_v2, venv_v2_repro, venv_oi, venv_tl, venv_gn next to this file)."""
 import csv
 import json
 import os
@@ -18,7 +18,8 @@ VENV = {"v2_nohttpx": "venv_v2_repro"}
 PKG = {"v2_nohttpx": "opentelemetry-instrumentation-openai-v2",
        "v2": "opentelemetry-instrumentation-openai-v2",
        "oi": "openinference-instrumentation-openai",
-       "tl": "opentelemetry-instrumentation-openai"}
+       "tl": "opentelemetry-instrumentation-openai",
+       "gn": "opentelemetry-instrumentation-genai-openai"}
 LABEL = {"v2_nohttpx": "opentelemetry-instrumentation-openai-v2 [plain install: util-genai 1.3b0, no httpx]",
          "v2": "opentelemetry-instrumentation-openai-v2 [util-genai pinned 1.1b0 + httpx 0.29.0]"}
 LIMIT = {"OTEL_ATTRIBUTE_VALUE_LENGTH_LIMIT": "4096"}
@@ -44,6 +45,14 @@ SETTINGS = {
         "capture_limit4096": {"OPENINFERENCE_HIDE_INPUTS": "false", "OPENINFERENCE_HIDE_OUTPUTS": "false",
                               **LIMIT},
     },
+    "gn": {
+        "default": {},
+        "capture": {"OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "true"},
+        "capture_span_only": {"OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "span_only"},
+        "capture_span_and_event": {"OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "span_and_event"},
+        "capture_span_only_limit4096": {"OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "span_only", **LIMIT},
+        "capture_span_and_event_limit4096": {"OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "span_and_event", **LIMIT},
+    },
     "tl": {
         "default": {},
         "capture": {"TRACELOOP_TRACE_CONTENT": "true"},
@@ -63,12 +72,20 @@ def versions(py):
     return out
 
 
+ONLY = sys.argv[1:]  # e.g. `python3 run_all.py gn` reruns one stack and keeps the other rows
+if ONLY:
+    SETTINGS = {k: v for k, v in SETTINGS.items() if k in ONLY}
+    PKG = {k: v for k, v in PKG.items() if k in ONLY}
+
 srv = subprocess.Popen([sys.executable, os.path.join(HERE, "mock_server.py"), str(PORT)])
 time.sleep(1.0)
 rows, raw = [], []
 try:
     vers = versions(sys.executable)
-    json.dump(vers, open(os.path.join(OUT, "versions.json"), "w"), indent=1)
+    vpath = os.path.join(OUT, "versions.json")
+    if ONLY and os.path.exists(vpath):
+        vers = {**json.load(open(vpath)), **vers}
+    json.dump(vers, open(vpath, "w"), indent=1)
     for stack, sets in SETTINGS.items():
         for setting, env in sets.items():
             e = {k: v for k, v in os.environ.items()
@@ -124,6 +141,12 @@ try:
 finally:
     srv.terminate()
 
+if ONLY:
+    keep = [json.loads(l) for l in open(os.path.join(OUT, "results.jsonl")) if json.loads(l)["stack"] not in ONLY]
+    raw = keep + raw
+    old = [r for r in csv.DictReader(open(os.path.join(HERE, "results.csv")))
+           if r["stack"] not in {LABEL.get(k, PKG[k]) for k in ONLY}]
+    rows = old + rows
 with open(os.path.join(OUT, "results.jsonl"), "w") as f:
     for d in raw:
         f.write(json.dumps(d) + "\n")
