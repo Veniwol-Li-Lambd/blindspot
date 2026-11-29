@@ -1,0 +1,27 @@
+### Gap 1: plain install, auto-instrumentation
+-- extra=[none] openai 3.60.0 opentelemetry-util-genai 1.3b0 
+   app: 1 ok line(s); spans exported: 0; stderr lines mentioning error: 0
+   manual import: ModuleNotFoundError: No module named 'httpx'
+-- extra=[httpx] httpx 0.29.0 openai 3.60.0 opentelemetry-util-genai 1.3b0 
+   app: 1 ok line(s); spans exported: 0; stderr lines mentioning error: 0
+   manual import: ModuleNotFoundError: No module named 'opentelemetry.util.genai.instruments'
+### Gap 2 and 3: util-genai pinned so the instrumentor imports
+-- documented flag only: OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=true
+true is not a valid option for `OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT` environment variable. Must be one of NO_CONTENT, SPAN_ONLY, EVENT_ONLY, SPAN_AND_EVENT. Defaulting to `NO_CONTENT`.
+true is not a valid option for `OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT` environment variable. Must be one of NO_CONTENT, SPAN_ONLY, EVENT_ONLY, SPAN_AND_EVENT. Defaulting to `NO_CONTENT`.
+true is not a valid option for `OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT` environment variable. Must be one of NO_CONTENT, SPAN_ONLY, EVENT_ONLY, SPAN_AND_EVENT. Defaulting to `NO_CONTENT`.
+returned: tool_chat_one_0
+spans: 1
+ span chat chat_one {"gen_ai.operation.name": "chat", "gen_ai.request.model": "chat_one", "gen_ai.provider.name": "openai", "gen_ai.response.finish_reasons": ["tool_calls"], "gen_ai.response.model": "chat_one", "gen_ai.response.id": "chatcmpl-chat_one", "gen_ai.usage.input_tokens": 11, "gen_ai.usage.output_tokens": 7, "openai.response.system_fingerprint": "fp_mock"}
+log records: 0
+-- same, util-genai 0.4b0 (released with openai-v2 2.4b0)
+returned: tool_chat_one_0
+spans: 1
+ span chat chat_one {"gen_ai.operation.name": "chat", "gen_ai.request.model": "chat_one", "gen_ai.system": "openai", "gen_ai.response.model": "chat_one", "gen_ai.response.finish_reasons": ["tool_calls"], "gen_ai.response.id": "chatcmpl-chat_one", "gen_ai.usage.input_tokens": 11, "gen_ai.usage.output_tokens": 7}
+log records: 2
+ log gen_ai.user.message {"gen_ai.system": "openai"}
+ log gen_ai.choice {"gen_ai.system": "openai"}
+-- Responses API, latest-experimental + SPAN_AND_EVENT
+returned: tool_resp_one_0
+spans: 0
+log records: 0

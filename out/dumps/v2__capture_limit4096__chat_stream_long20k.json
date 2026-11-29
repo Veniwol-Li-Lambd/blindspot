@@ -1,0 +1,18 @@
+{
+ "spans": [
+  {
+   "name": "chat chat_stream_long20k",
+   "attributes": {
+    "gen_ai.operation.name": "chat",
+    "gen_ai.request.model": "chat_stream_long20k",
+    "gen_ai.provider.name": "openai",
+    "gen_ai.response.model": "chat_stream_long20k",
+    "gen_ai.response.id": "chatcmpl-chat_stream_long20k",
+    "gen_ai.usage.input_tokens": 11,
+    "gen_ai.usage.output_tokens": 7
+   },
+   "events": []
+  }
+ ],
+ "logs": []
+}

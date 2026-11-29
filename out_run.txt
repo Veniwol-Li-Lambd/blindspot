@@ -1,0 +1,180 @@
+v2_nohttpx capture                          chat_one                 0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          chat_parallel3           0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          chat_stream_one          0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          chat_stream_parallel3    0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          chat_parallel3_2k        0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          chat_stream_parallel3_2k 0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          chat_long20k             0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          chat_stream_long20k      0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          resp_one                 0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          resp_stream_one          0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          resp_parallel3           0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          resp_stream_parallel3    0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          resp_parallel3_2k        0/3 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/3
+v2_nohttpx capture                          resp_long20k             0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2_nohttpx capture                          resp_stream_long20k      0/1 missing              NO SPAN logs=0 instrumentor_import_failed=ModuleNotFoundError: No module named 'httpx' names_seen=0/1
+v2  default                          chat_one                 0/1 missing              spans=1:chat chat_one logs=0 names_seen=0/1
+v2  default                          chat_parallel3           0/3 missing              spans=1:chat chat_parallel3 logs=0 names_seen=0/3
+v2  default                          chat_stream_one          0/1 missing              spans=1:chat chat_stream_one logs=0 names_seen=0/1
+v2  default                          chat_stream_parallel3    0/3 missing              spans=1:chat chat_stream_parallel3 logs=0 names_seen=0/3
+v2  default                          chat_parallel3_2k        0/3 missing              spans=1:chat chat_parallel3_2k logs=0 names_seen=0/3
+v2  default                          chat_stream_parallel3_2k 0/3 missing              spans=1:chat chat_stream_parallel3_2k logs=0 names_seen=0/3
+v2  default                          chat_long20k             0/1 missing              spans=1:chat chat_long20k logs=0 names_seen=0/1
+v2  default                          chat_stream_long20k      0/1 missing              spans=1:chat chat_stream_long20k logs=0 names_seen=0/1
+v2  default                          resp_one                 0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  default                          resp_stream_one          0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  default                          resp_parallel3           0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  default                          resp_stream_parallel3    0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  default                          resp_parallel3_2k        0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  default                          resp_long20k             0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  default                          resp_stream_long20k      0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture                          chat_one                 0/1 missing              spans=1:chat chat_one logs=0 names_seen=0/1
+v2  capture                          chat_parallel3           0/3 missing              spans=1:chat chat_parallel3 logs=0 names_seen=0/3
+v2  capture                          chat_stream_one          0/1 missing              spans=1:chat chat_stream_one logs=0 names_seen=0/1
+v2  capture                          chat_stream_parallel3    0/3 missing              spans=1:chat chat_stream_parallel3 logs=0 names_seen=0/3
+v2  capture                          chat_parallel3_2k        0/3 missing              spans=1:chat chat_parallel3_2k logs=0 names_seen=0/3
+v2  capture                          chat_stream_parallel3_2k 0/3 missing              spans=1:chat chat_stream_parallel3_2k logs=0 names_seen=0/3
+v2  capture                          chat_long20k             0/1 missing              spans=1:chat chat_long20k logs=0 names_seen=0/1
+v2  capture                          chat_stream_long20k      0/1 missing              spans=1:chat chat_stream_long20k logs=0 names_seen=0/1
+v2  capture                          resp_one                 0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture                          resp_stream_one          0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture                          resp_parallel3           0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture                          resp_stream_parallel3    0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture                          resp_parallel3_2k        0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture                          resp_long20k             0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture                          resp_stream_long20k      0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_span_and_event    chat_one                 1/1 complete             spans=1:chat chat_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;spa
+v2  capture_latest_span_and_event    chat_parallel3           3/3 complete             spans=1:chat chat_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].at
+v2  capture_latest_span_and_event    chat_stream_one          1/1 complete             spans=1:chat chat_stream_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].a
+v2  capture_latest_span_and_event    chat_stream_parallel3    3/3 complete             spans=1:chat chat_stream_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.deta
+v2  capture_latest_span_and_event    chat_parallel3_2k        3/3 complete             spans=1:chat chat_parallel3_2k logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details]
+v2  capture_latest_span_and_event    chat_stream_parallel3_2k 3/3 complete             spans=1:chat chat_stream_parallel3_2k logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.d
+v2  capture_latest_span_and_event    chat_long20k             1/1 complete             spans=1:chat chat_long20k logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr
+v2  capture_latest_span_and_event    chat_stream_long20k      1/1 complete             spans=1:chat chat_stream_long20k logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.detail
+v2  capture_latest_span_and_event    resp_one                 0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_span_and_event    resp_stream_one          0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_span_and_event    resp_parallel3           0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_latest_span_and_event    resp_stream_parallel3    0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_latest_span_and_event    resp_parallel3_2k        0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_latest_span_and_event    resp_long20k             0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_span_and_event    resp_stream_long20k      0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_limit4096                chat_one                 0/1 missing              spans=1:chat chat_one logs=0 names_seen=0/1
+v2  capture_limit4096                chat_parallel3           0/3 missing              spans=1:chat chat_parallel3 logs=0 names_seen=0/3
+v2  capture_limit4096                chat_stream_one          0/1 missing              spans=1:chat chat_stream_one logs=0 names_seen=0/1
+v2  capture_limit4096                chat_stream_parallel3    0/3 missing              spans=1:chat chat_stream_parallel3 logs=0 names_seen=0/3
+v2  capture_limit4096                chat_parallel3_2k        0/3 missing              spans=1:chat chat_parallel3_2k logs=0 names_seen=0/3
+v2  capture_limit4096                chat_stream_parallel3_2k 0/3 missing              spans=1:chat chat_stream_parallel3_2k logs=0 names_seen=0/3
+v2  capture_limit4096                chat_long20k             0/1 missing              spans=1:chat chat_long20k logs=0 names_seen=0/1
+v2  capture_limit4096                chat_stream_long20k      0/1 missing              spans=1:chat chat_stream_long20k logs=0 names_seen=0/1
+v2  capture_limit4096                resp_one                 0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_limit4096                resp_stream_one          0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_limit4096                resp_parallel3           0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_limit4096                resp_stream_parallel3    0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_limit4096                resp_parallel3_2k        0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_limit4096                resp_long20k             0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_limit4096                resp_stream_long20k      0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_limit4096         chat_one                 1/1 complete             spans=1:chat chat_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].attr;spa
+v2  capture_latest_limit4096         chat_parallel3           3/3 complete             spans=1:chat chat_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.details].at
+v2  capture_latest_limit4096         chat_stream_one          1/1 complete             spans=1:chat chat_stream_one logs=1 spans_only_seen=1/1(complete) where=log[gen_ai.client.inference.operation.details].a
+v2  capture_latest_limit4096         chat_stream_parallel3    3/3 complete             spans=1:chat chat_stream_parallel3 logs=1 spans_only_seen=3/3(complete) where=log[gen_ai.client.inference.operation.deta
+v2  capture_latest_limit4096         chat_parallel3_2k        3/3 complete             spans=1:chat chat_parallel3_2k logs=1 spans_only_seen=1/3(complete/missing/truncated) where=log[gen_ai.client.inference.
+v2  capture_latest_limit4096         chat_stream_parallel3_2k 3/3 complete             spans=1:chat chat_stream_parallel3_2k logs=1 spans_only_seen=1/3(complete/missing/truncated) where=log[gen_ai.client.inf
+v2  capture_latest_limit4096         chat_long20k             0/1 truncated            spans=1:chat chat_long20k logs=1 spans_only_seen=0/1(truncated) max_arg_string=4096/20206 where=log[gen_ai.client.infere
+v2  capture_latest_limit4096         chat_stream_long20k      0/1 truncated            spans=1:chat chat_stream_long20k logs=1 spans_only_seen=0/1(truncated) max_arg_string=4096/20241 where=log[gen_ai.client
+v2  capture_latest_limit4096         resp_one                 0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_limit4096         resp_stream_one          0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_limit4096         resp_parallel3           0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_latest_limit4096         resp_stream_parallel3    0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_latest_limit4096         resp_parallel3_2k        0/3 missing              NO SPAN logs=0 names_seen=0/3
+v2  capture_latest_limit4096         resp_long20k             0/1 missing              NO SPAN logs=0 names_seen=0/1
+v2  capture_latest_limit4096         resp_stream_long20k      0/1 missing              NO SPAN logs=0 names_seen=0/1
+oi  default                          chat_one                 1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_parallel3           3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_stream_one          1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_stream_parallel3    3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_parallel3_2k        3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_stream_parallel3_2k 3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_long20k             1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          chat_stream_long20k      1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  default                          resp_one                 1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  default                          resp_stream_one          1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  default                          resp_parallel3           3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  default                          resp_stream_parallel3    3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  default                          resp_parallel3_2k        3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  default                          resp_long20k             1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  default                          resp_stream_long20k      1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          chat_one                 1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_parallel3           3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_stream_one          1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_stream_parallel3    3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_parallel3_2k        3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_stream_parallel3_2k 3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_long20k             1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          chat_stream_long20k      1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture                          resp_one                 1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          resp_stream_one          1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          resp_parallel3           3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          resp_stream_parallel3    3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          resp_parallel3_2k        3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          resp_long20k             1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture                          resp_stream_long20k      1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture_limit4096                chat_one                 1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_parallel3           3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_stream_one          1/1 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_stream_parallel3    3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_parallel3_2k        3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_stream_parallel3_2k 3/3 complete             spans=1:ChatCompletion logs=0 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_long20k             0/1 truncated            spans=1:ChatCompletion logs=0 max_arg_string=4096/20206 where=span[ChatCompletion].attr
+oi  capture_limit4096                chat_stream_long20k      0/1 truncated            spans=1:ChatCompletion logs=0 max_arg_string=4096/20241 where=span[ChatCompletion].attr
+oi  capture_limit4096                resp_one                 1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture_limit4096                resp_stream_one          1/1 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture_limit4096                resp_parallel3           3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture_limit4096                resp_stream_parallel3    3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture_limit4096                resp_parallel3_2k        3/3 complete             spans=1:Response logs=0 where=span[Response].attr
+oi  capture_limit4096                resp_long20k             0/1 truncated            spans=1:Response logs=0 max_arg_string=4096/20206 where=span[Response].attr
+oi  capture_limit4096                resp_stream_long20k      0/1 truncated            spans=1:Response logs=0 max_arg_string=4096/20241 where=span[Response].attr
+tl  default                          chat_one                 1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_parallel3           3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_stream_one          1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_stream_parallel3    3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_parallel3_2k        3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_stream_parallel3_2k 3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_long20k             1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          chat_stream_long20k      1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  default                          resp_one                 1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  default                          resp_stream_one          1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  default                          resp_parallel3           3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  default                          resp_stream_parallel3    3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  default                          resp_parallel3_2k        3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  default                          resp_long20k             1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  default                          resp_stream_long20k      1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          chat_one                 1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_parallel3           3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_stream_one          1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_stream_parallel3    3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_parallel3_2k        3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_stream_parallel3_2k 3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_long20k             1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          chat_stream_long20k      1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture                          resp_one                 1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          resp_stream_one          1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          resp_parallel3           3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          resp_stream_parallel3    3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          resp_parallel3_2k        3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          resp_long20k             1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture                          resp_stream_long20k      1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture_limit4096                chat_one                 1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture_limit4096                chat_parallel3           3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture_limit4096                chat_stream_one          1/1 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture_limit4096                chat_stream_parallel3    3/3 complete             spans=1:openai.chat logs=0 where=span[openai.chat].attr
+tl  capture_limit4096                chat_parallel3_2k        1/3 complete/missing/truncated spans=1:openai.chat logs=0 names_seen=2/3 max_arg_string=4096/2231 where=span[openai.chat].attr
+tl  capture_limit4096                chat_stream_parallel3_2k 1/3 complete/missing/truncated spans=1:openai.chat logs=0 names_seen=2/3 max_arg_string=4096/2266 where=span[openai.chat].attr
+tl  capture_limit4096                chat_long20k             0/1 truncated            spans=1:openai.chat logs=0 max_arg_string=4096/20206 where=span[openai.chat].attr
+tl  capture_limit4096                chat_stream_long20k      0/1 truncated            spans=1:openai.chat logs=0 max_arg_string=4096/20241 where=span[openai.chat].attr
+tl  capture_limit4096                resp_one                 1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture_limit4096                resp_stream_one          1/1 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture_limit4096                resp_parallel3           3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture_limit4096                resp_stream_parallel3    3/3 complete             spans=1:openai.response logs=0 where=span[openai.response].attr
+tl  capture_limit4096                resp_parallel3_2k        1/3 complete/missing/truncated spans=1:openai.response logs=0 names_seen=2/3 max_arg_string=4096/2231 where=span[openai.response].attr
+tl  capture_limit4096                resp_long20k             0/1 truncated            spans=1:openai.response logs=0 max_arg_string=4096/20206 where=span[openai.response].attr
+tl  capture_limit4096                resp_stream_long20k      0/1 truncated            spans=1:openai.response logs=0 max_arg_string=4096/20241 where=span[openai.response].attr

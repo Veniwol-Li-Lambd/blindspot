@@ -1,0 +1,39 @@
+== venv_v2
+httpx==0.29.0
+httpx2==2.16.2
+openai==3.60.0
+opentelemetry-api==1.45.2
+opentelemetry-instrumentation==0.66b2
+opentelemetry-instrumentation-openai-v2==2.4b0
+opentelemetry-sdk==1.45.2
+opentelemetry-semantic-conventions==0.66b2
+opentelemetry-util-genai==1.1b0
+== venv_v2_repro
+httpx2==2.16.2
+openai==3.60.0
+opentelemetry-api==1.45.2
+opentelemetry-distro==0.66b2
+opentelemetry-instrumentation==0.66b2
+opentelemetry-instrumentation-openai-v2==2.4b0
+opentelemetry-sdk==1.45.2
+opentelemetry-semantic-conventions==0.66b2
+opentelemetry-util-genai==1.3b0
+== venv_oi
+httpx2==2.16.2
+openai==3.60.0
+openinference-instrumentation==0.1.83
+openinference-instrumentation-openai==0.1.77
+openinference-semantic-conventions==0.1.47
+opentelemetry-api==1.45.2
+opentelemetry-instrumentation==0.66b2
+opentelemetry-sdk==1.45.2
+opentelemetry-semantic-conventions==0.66b2
+== venv_tl
+httpx2==2.16.2
+openai==3.60.0
+opentelemetry-api==1.45.2
+opentelemetry-instrumentation==0.66b2
+opentelemetry-instrumentation-openai==0.63.1
+opentelemetry-sdk==1.45.2
+opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions-ai==0.5.1

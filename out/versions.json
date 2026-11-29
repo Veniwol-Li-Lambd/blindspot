@@ -1,0 +1,23 @@
+{
+ "v2_nohttpx": {
+  "openai": "3.60.0",
+  "opentelemetry-sdk": "1.45.2",
+  "opentelemetry-instrumentation-openai-v2": "2.4b0"
+ },
+ "v2": {
+  "openai": "3.60.0",
+  "opentelemetry-sdk": "1.45.2",
+  "opentelemetry-instrumentation-openai-v2": "2.4b0",
+  "httpx": "0.29.0"
+ },
+ "oi": {
+  "openai": "3.60.0",
+  "opentelemetry-sdk": "1.45.2",
+  "openinference-instrumentation-openai": "0.1.77"
+ },
+ "tl": {
+  "openai": "3.60.0",
+  "opentelemetry-sdk": "1.45.2",
+  "opentelemetry-instrumentation-openai": "0.63.1"
+ }
+}
