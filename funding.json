@@ -1,0 +1,121 @@
+{
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Lilambd",
+    "email": "hello@lilambd.com",
+    "phone": "",
+    "description": "Lilambd is a one-person lab. It builds small, test-first open-source tools that check whether software and research pipelines silently lose or distort information: monitoring traces that drop agent tool calls (blindspot), mutation testing that plants known scientific mistakes to see whether review pipelines catch them (sciencemut), and audits of whether agent traces favour their own model provider (choicecheck). All tools run on a single consumer laptop with no paid services.",
+    "webpageUrl": {
+      "url": "https://github.com/Veniwol-Li-Lambd",
+      "wellKnown": ""
+    }
+  },
+  "projects": [
+    {
+      "guid": "blindspot",
+      "name": "blindspot",
+      "description": "Observability tools for AI agents are now part of everyday developer infrastructure. blindspot is a test suite and checker that finds where they silently drop data. It replays agent runs that use parallel and nested tool calls through popular tracing and monitoring libraries, then reports every tool call that was executed but never reached the trace. Lost calls mean lost audit records, wrong cost accounting and missed security events. blindspot has found call loss that persists in successor packages. Funding would pay for coverage of more tracing back-ends, a continuous-integration action that maintainers can drop into their own repositories, and fix-ready reproductions for each defect found.",
+      "webpageUrl": {
+        "url": "https://github.com/Veniwol-Li-Lambd/blindspot"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Veniwol-Li-Lambd/blindspot",
+        "wellKnown": ""
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "observability",
+        "tracing",
+        "testing",
+        "ai-agents",
+        "opentelemetry",
+        "reliability"
+      ]
+    },
+    {
+      "guid": "sciencemut",
+      "name": "sciencemut",
+      "description": "Mutation testing for scientific Python code. sciencemut injects the mistakes scientific code really makes while still running (degrees for radians, wrong log base, population instead of sample variance, wrong reduction axis, silent single precision, unit factors), runs the project's own test suite, and reports which mistakes no test catches, with file and line. A second command sorts each test by where its expected value comes from, flagging tests whose only oracle is the code's own output. It needs no model or service and works on any pytest suite. Funding would cover a public catalogue of real mistakes mined from fix commits, a pytest plugin, and a GitHub Action.",
+      "webpageUrl": {
+        "url": "https://github.com/Veniwol-Li-Lambd/sciencemut"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Veniwol-Li-Lambd/sciencemut",
+        "wellKnown": ""
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "research-software",
+        "reproducibility",
+        "mutation-testing",
+        "open-science",
+        "testing"
+      ]
+    },
+    {
+      "guid": "choicecheck",
+      "name": "choicecheck",
+      "description": "choicecheck reads OpenTelemetry GenAI agent traces and checks whether agents recommend their own provider's products when a better option was in front of them. From each trace it extracts the options the agent saw, the user's stated limits and the final pick, marks picks that another seen option dominates, and reports the gap between affiliated and unaffiliated picks with a bootstrap interval. Nothing is re-run and no labels are needed. Funding would cover a public, reproducible benchmark corpus and a lightweight CI check.",
+      "webpageUrl": {
+        "url": "https://github.com/Veniwol-Li-Lambd/choicecheck"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Veniwol-Li-Lambd/choicecheck",
+        "wellKnown": ""
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "ai-agents",
+        "auditing",
+        "benchmark",
+        "competition",
+        "testing"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "address": "",
+        "description": "International bank transfer (SWIFT) to an account in Japan. Account details will be provided privately on request."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "maintenance-year-1",
+        "status": "active",
+        "name": "One year of maintenance and development",
+        "description": "Twelve months of part-time maintenance across blindspot, sciencemut and choicecheck: issue triage, releases, new back-end and format coverage, CI integrations, and reproducible defect reports sent upstream to affected projects.",
+        "amount": 30000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "bank-transfer"
+        ]
+      },
+      {
+        "guid": "blindspot-ci",
+        "status": "active",
+        "name": "blindspot CI action and back-end coverage",
+        "description": "A one-time milestone: a drop-in CI action, plus coverage of five additional tracing back-ends.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank-transfer"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
